@@ -5,4 +5,4 @@ Os alunos responsaveis pelo desenvolvimento foram: Cauê e Estefanie do curso su
 _Para consultar os documentos relacionados a este projeto acesse os links abaixo:_
 
 
-[Requisitos Funcionais](https://github.com/caueshadow/Comparador-de-Combustivel/wiki/Requisitos-Funcionais)
+[Requisitos Funcionais](https://github.com/caueshadow/ComparadorCombustivel/wiki/Requisitos-Funcionais)
