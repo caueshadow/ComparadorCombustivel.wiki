@@ -10,3 +10,4 @@ A camada que é responsável pela comunicação entre o usuário e o software é
 Responsável por gerenciar e controlar os dados e como eles se comportam dentro das funções e lógica do software. É o detentor de dados que recebe informações do *Controller,* e verifica se estão de acordo com o desejado.
 
 A imagem a seguir, mostra um exemplo da comunicação entre as camadas. O usuário se comunica com a interface gráfica, que é a camada *View.* A interface gráfica se comunica com um intermediário, que é o *Controller*, e este se comunica com o *Model*, que executa as regras do sistema.
+![image](https://github.com/caueshadow/ComparadorCombustivel/assets/160976017/4be9260a-9350-4c82-b9fa-4861f64b6a83)
