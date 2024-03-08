@@ -25,4 +25,6 @@ Acesso a banco de dados: Não
 
 [Requisitos Funcionais](https://github.com/caueshadow/ComparadorCombustivel/wiki/Requisitos-Funcionais)
 
+[Requisitos Não Funcionais](https://github.com/caueshadow/ComparadorCombustivel/wiki/Requisitos-N%C3%A3o-Funcionais)
+
 [Arquitetura do Sistema](https://github.com/caueshadow/ComparadorCombustivel/wiki/Arquitetura-do-Sitema)
