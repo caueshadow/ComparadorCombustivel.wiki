@@ -1,4 +1,3 @@
-## Requisitos Funcionais de Usuario
 Os requisitos funcionais de usuário são aspectos cruciais no desenvolvimento de um *software*, pois definem as funcionalidades que o *software* necessita ter para atender adequadamente às expectativas do cliente. Esses requisitos são determinados de acordo com as necessidades específicas do cliente e são fundamentais para garantir que o software seja útil e eficaz para o usuário final. 
 
 Na figura a seguir é exibido o diagrama de casos de uso do sistema desenvolvido.
