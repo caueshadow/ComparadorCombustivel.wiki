@@ -2,15 +2,15 @@
 
 Os alunos responsaveis pelo desenvolvimento foram: Cauê e Estefanie do curso superior de Analise e Desenvolvimento de Sistemas(ADS) Campus Barretos.
 
-**Introdução**
+## Introdução
 
 O Sistema Calcula Combustível (SCC) é um *software*, desenvolvido com a premissa de auxiliar o consumidor, no momento do abastecimento de seu veículo.  Ele fornece ao usuário o valor mais rentável, de acordo com as informações fornecidas pelo mesmo.
 
-**Motivação**
+## Motivação
 
 Visando oferecer economia e facilidade para o dia a dia do cliente, foi desenvolvido este *software.*  Desta forma o sistema exibe de maneira simples e rápida o combustível mais vantajoso no momento. 
 
-**Resumo do Sistema:**
+## Resumo do Sistema:
 
 Nome: Sistema Calcula Combustível (SCC)
 
@@ -20,7 +20,7 @@ Linguagem: C#
 
 Acesso a banco de dados: Não
 
-_Para consultar os documentos relacionados a este projeto acesse os links abaixo:_
+## _Para consultar os documentos relacionados a este projeto acesse os links abaixo:_
 
 
 [Requisitos Funcionais](https://github.com/caueshadow/ComparadorCombustivel/wiki/Requisitos-Funcionais)
