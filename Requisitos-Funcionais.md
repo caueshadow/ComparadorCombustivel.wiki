@@ -6,20 +6,19 @@ Na figura a seguir é exibido o diagrama de casos de uso do sistema desenvolvido
 
 O cliente é o único responsável por atuar no sistema. Abaixo, descrevem-se os requisitos funcionais do usuário.
 
-## Requisito RF01 -  Calcular Combustível
+## [RF01](https://github.com/caueshadow/ComparadorCombustivel/wiki/RF01) - Calcular Combustivel
 
 O sistema deve permitir que o usuário com base nas informações inseridas por ele, consiga receber o valor resultante do cálculo.
 
-## Requisito RF02 - Altera Dados
+## [RF02](https://github.com/caueshadow/ComparadorCombustivel/wiki/RF02) - Alterar Dados
 
 O sistema deve permitir que o usuário modifique os dados fornecidos  anteriormente.
 
-## Requisito RF03 - Sair
+## [RF03](https://github.com/caueshadow/ComparadorCombustivel/wiki/RF03) - Sair Programa
 
 O sistema deve permitir que o usuário encerre o programa.
 
-[RF01](https://github.com/caueshadow/ComparadorCombustivel/wiki/RF01) - Calcular Combustivel
 
-[RF02](https://github.com/caueshadow/ComparadorCombustivel/wiki/RF02) - Alterar Dados
 
-[RF03](https://github.com/caueshadow/ComparadorCombustivel/wiki/RF03) - Sair Programa
+
+
